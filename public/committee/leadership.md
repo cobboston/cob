@@ -21,8 +21,6 @@
   ![Annette Mukidi](./annette-mukidi.jpeg)
 - **Molly Nyesigomwe** — Director of Outreach and Social Publicity
   ![Molly Nyesigomwe](./molly-nyesigomwe.jpeg)
-- **Anita Brave** — Assistant Director of Outreach and Publicity
-  ![Anita Brave](./anita-brave.jpeg)
 - **Asasira Arthur** — Director of Information Technology and Records
   ![Asasira Arthur](./asasira-arthur.jpeg)
 

@@ -63,13 +63,6 @@ export const TEAM = {
       image: `${COMMITTEE}/molly-nyesigomwe.jpeg`,
     },
     {
-      name: "Anita Brave",
-      role: "Assistant Director of Outreach and Publicity",
-      bio: "Helps spread the word and welcome newcomers into the community.",
-      initials: "AB",
-      image: `${COMMITTEE}/anita-brave.jpeg`,
-    },
-    {
       name: "Asasira Arthur",
       role: "Director of Information Technology and Records",
       bio: "Keeps the community's tools, records, and digital home running.",
