@@ -20,7 +20,7 @@ export function TeamGrid() {
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {TEAM.members.map((member, i) => (
             <Reveal key={member.name} delay={(i % 3) * 0.06}>
-              <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-forest/10 bg-paper transition-all hover:-translate-y-1 hover:border-forest/20 hover:shadow-lg">
+              <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-forest/15 bg-paper shadow-card transition-all hover:-translate-y-1 hover:border-forest/20 hover:shadow-card-hover">
                 {member.image ? (
                   <div className="relative aspect-square w-full overflow-hidden bg-sage/30">
                     <Image

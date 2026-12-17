@@ -14,7 +14,7 @@ export function VisionMission() {
     >
       <div className="mt-14 grid gap-5 md:grid-cols-2">
         <Reveal>
-          <article className="flex h-full flex-col rounded-3xl border border-forest/12 bg-paper p-9 shadow-sm">
+          <article className="flex h-full flex-col rounded-3xl border border-forest/15 bg-paper p-9 shadow-card">
             <span className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-clay/10 text-clay">
               <Eye size={22} strokeWidth={1.75} />
             </span>

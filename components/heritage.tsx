@@ -14,7 +14,7 @@ export function Heritage() {
       <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {HERITAGE.peoples.map((people, i) => (
           <Reveal key={people.name} delay={i * 0.06}>
-            <article className="group h-full rounded-2xl border border-forest/10 bg-paper p-6 transition-colors hover:border-forest/25">
+            <article className="group h-full rounded-2xl border border-forest/15 bg-paper shadow-card hover:shadow-card-hover p-6 transition-all hover:border-forest/25">
               <span
                 className="font-display block text-sm font-semibold text-clay"
                 aria-hidden
