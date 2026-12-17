@@ -14,7 +14,11 @@ type PageHeroProps = {
   perPool?: number;
 };
 
-/** Compact interior-page header with the terraced-hill motif. */
+/**
+ * Interior-page header with the terraced-hill motif. Fills the first screen so
+ * the hills sit on the bottom edge on load, with the content centred in the
+ * space between the fixed site header and the hills.
+ */
 export function PageHero({
   eyebrow,
   title,
@@ -23,12 +27,12 @@ export function PageHero({
   perPool = 3,
 }: PageHeroProps) {
   return (
-    <section className="relative isolate overflow-hidden bg-gradient-to-b from-cream via-cream to-sand">
+    <section className="relative isolate flex min-h-[100svh] flex-col justify-center overflow-hidden bg-gradient-to-b from-cream via-cream to-sand">
       <div
         aria-hidden
         className="pointer-events-none absolute left-1/2 top-16 -z-10 h-80 w-[34rem] -translate-x-1/2 rounded-full bg-gold-soft/25 blur-[120px]"
       />
-      <div className="relative z-10 mx-auto grid max-w-6xl grid-cols-1 items-center gap-8 px-6 pb-24 pt-28 sm:gap-12 sm:px-8 sm:pb-28 sm:pt-32 lg:grid-cols-2 lg:gap-10 lg:px-12">
+      <div className="relative z-10 mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-8 px-6 pb-32 pt-28 sm:gap-12 sm:px-8 sm:pb-40 sm:pt-28 lg:grid-cols-2 lg:gap-10 lg:px-12">
         <div className="text-center lg:text-left">
           <Reveal>
             <p className="eyebrow inline-flex items-center gap-2 rounded-full border border-forest/15 bg-paper/60 px-4 py-1.5 text-forest">
@@ -55,7 +59,7 @@ export function PageHero({
           />
         </div>
       </div>
-      <Hills className="absolute bottom-0 left-0 z-0 h-20 w-full sm:h-28" />
+      <Hills className="absolute bottom-0 left-0 z-0 h-24 w-full sm:h-36" />
     </section>
   );
 }

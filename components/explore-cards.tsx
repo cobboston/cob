@@ -18,7 +18,7 @@ export function ExploreCards() {
           <Reveal key={card.href} delay={i * 0.06}>
             <Link
               href={card.href}
-              className="group flex h-full flex-col rounded-2xl border border-forest/12 bg-paper p-7 transition-all hover:-translate-y-1 hover:border-forest/25 hover:shadow-md"
+              className="group flex h-full flex-col rounded-2xl border border-forest/15 bg-paper shadow-card p-7 transition-all hover:-translate-y-1 hover:border-forest/25 hover:shadow-card-hover"
             >
               <span
                 className="font-display text-sm font-semibold text-clay"

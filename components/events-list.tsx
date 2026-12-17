@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { CalendarDays, Clock, MapPin, ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/reveal";
+import { EventDateThumb } from "@/components/event-date-thumb";
 import { EVENTS, type EventItem } from "@/lib/content";
 
 const MONTHS = [
@@ -23,27 +24,30 @@ function parseDate(iso: string) {
   return { year: y, month: MONTHS[m - 1], day: d };
 }
 
-function EventCard({ event, past }: { event: EventItem; past?: boolean }) {
+function EventCard({
+  event,
+  past,
+  index = 0,
+}: {
+  event: EventItem;
+  past?: boolean;
+  index?: number;
+}) {
   const { month, day } = parseDate(event.dateISO);
   return (
     <Link
       href={`/events/${event.slug}`}
-      className={`group flex flex-col gap-5 rounded-2xl border border-forest/10 bg-paper p-5 transition-all hover:-translate-y-0.5 hover:border-forest/25 hover:shadow-md sm:flex-row sm:items-stretch sm:gap-6 ${
+      className={`group flex flex-col gap-5 rounded-2xl border border-forest/15 bg-paper shadow-card p-5 transition-all hover:-translate-y-0.5 hover:border-forest/25 hover:shadow-card-hover sm:flex-row sm:items-stretch sm:gap-6 ${
         past ? "opacity-75" : ""
       }`}
     >
-      <div
-        className={`flex shrink-0 flex-col items-center justify-center rounded-xl px-5 py-4 sm:w-24 ${
-          past ? "bg-sand text-forest" : "bg-forest text-cream"
-        }`}
-      >
-        <span className="text-xs font-semibold uppercase tracking-wide">
-          {month}
-        </span>
-        <span className="font-display text-3xl font-semibold leading-none">
-          {day}
-        </span>
-      </div>
+      <EventDateThumb
+        month={month}
+        day={day}
+        images={event.gallery ?? []}
+        offset={index * 700}
+        past={past}
+      />
 
       <div className="flex-1">
         <div className="flex flex-wrap items-center gap-3">
@@ -96,7 +100,7 @@ export function EventsList() {
             <div className="mt-6 space-y-4">
               {upcoming.map((event, i) => (
                 <Reveal key={event.title} delay={i * 0.05}>
-                  <EventCard event={event} />
+                  <EventCard event={event} index={i} />
                 </Reveal>
               ))}
             </div>
@@ -111,7 +115,7 @@ export function EventsList() {
             <div className="mt-6 space-y-4">
               {past.map((event, i) => (
                 <Reveal key={event.title} delay={i * 0.05}>
-                  <EventCard event={event} past />
+                  <EventCard event={event} past index={i} />
                 </Reveal>
               ))}
             </div>

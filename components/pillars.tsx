@@ -16,7 +16,7 @@ export function Pillars() {
           const Icon = pillar.icon;
           return (
             <Reveal key={pillar.title} delay={(i % 3) * 0.06}>
-              <article className="group h-full rounded-2xl border border-forest/10 bg-paper p-7 transition-all hover:-translate-y-1 hover:border-forest/20 hover:shadow-md">
+              <article className="group h-full rounded-2xl border border-forest/15 bg-paper shadow-card p-7 transition-all hover:-translate-y-1 hover:border-forest/20 hover:shadow-card-hover">
                 <span className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-forest/8 text-forest transition-colors group-hover:bg-forest group-hover:text-cream">
                   <Icon size={22} strokeWidth={1.75} />
                 </span>

@@ -4,7 +4,11 @@
   /* Surfaces */
   --color-cream: #f9f5ec;
   --color-sand: #f0e7d6;
-  --color-paper: #fffdf8;
+  --color-paper: #ffffff;
+
+  /* Card elevation: a soft, forest-tinted lift so cards separate from the cream page */
+  --shadow-card: 0 1px 3px rgb(17 40 30 / 0.08), 0 6px 14px -4px rgb(17 40 30 / 0.1), 0 16px 36px -12px rgb(17 40 30 / 0.28);
+  --shadow-card-hover: 0 2px 5px rgb(17 40 30 / 0.1), 0 10px 22px -6px rgb(17 40 30 / 0.14), 0 26px 52px -16px rgb(17 40 30 / 0.36);
 
   /* Ink / text */
   --color-ink: #16221b;
