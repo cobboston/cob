@@ -32,10 +32,8 @@ export function SiteHeader() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${
-        scrolled
-          ? "border-b border-forest/10 bg-cream/85 backdrop-blur-md"
-          : "border-b border-transparent bg-transparent"
+      className={`fixed inset-x-0 top-0 z-50 border-b-2 border-forest/15 transition-colors duration-300 ${
+        scrolled ? "bg-cream/85 backdrop-blur-md" : "bg-transparent"
       }`}
     >
       <nav className="mx-auto flex h-20 max-w-6xl items-center justify-between px-6">
