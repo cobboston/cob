@@ -230,9 +230,24 @@ export const EVENTS = {
         { src: "/events/eugene-nkore-birthday/05.jpg", alt: "" },
         { src: "/events/eugene-nkore-birthday/06.jpg", alt: "" },
         { src: "/events/eugene-nkore-birthday/07.jpg", alt: "" },
-        { src: "/events/eugene-nkore-birthday/08.jpg", alt: "" },
-        { src: "/events/eugene-nkore-birthday/09.jpg", alt: "" },
-        { src: "/events/eugene-nkore-birthday/10.jpg", alt: "" },
+      ],
+    },
+    {
+      slug: "barnabas-bwengye-housewarming",
+      title: "Barnabas Bwengye's Housewarming",
+      dateISO: "2025-09-14",
+      dateLabel: "Sun, Sep 14, 2025",
+      time: "4:00 PM",
+      location: "Dracut, MA",
+      blurb: "Celebrating Barnabas Bwengye's new home with the CoB Boston family.",
+      tag: "Housewarming",
+      description: [
+        "The family of Mr. and Mrs. Barnabas Bwengye welcomed friends and the CoB Boston family to their new home in Dracut for a housewarming, home blessing and Thanksgiving mass.",
+      ],
+      gallery: [
+        { src: "/events/barnabas-bwengye-housewarming/01.jpg", alt: "Guests gathered in the garden at night" },
+        { src: "/events/barnabas-bwengye-housewarming/02.jpg", alt: "Guests posing for a group photo in the garden" },
+        { src: "/events/barnabas-bwengye-housewarming/03.jpg", alt: "Guests laughing together at the housewarming" },
       ],
     },
     {
