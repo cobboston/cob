@@ -69,9 +69,11 @@ function EventCard({
           {event.blurb}
         </p>
         <div className="mt-3 flex flex-wrap gap-x-5 gap-y-1.5 text-sm text-ink/70">
-          <span className="inline-flex items-center gap-1.5">
-            <Clock size={14} className="text-forest" /> {event.time}
-          </span>
+          {event.time && (
+            <span className="inline-flex items-center gap-1.5">
+              <Clock size={14} className="text-forest" /> {event.time}
+            </span>
+          )}
           <span className="inline-flex items-center gap-1.5">
             <MapPin size={14} className="text-forest" /> {event.location}
           </span>

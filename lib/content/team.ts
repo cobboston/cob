@@ -32,7 +32,7 @@ export const TEAM = {
       role: "Treasurer",
       bio: "Stewards the community's resources with care and transparency.",
       initials: "JR",
-      image: `${COMMITTEE}/jackie-rwanika-laroche.jpeg`,
+      image: `${COMMITTEE}/annette-mukidi.jpeg`,
     },
     {
       name: "Kwesiga Ivan Denis",
@@ -53,7 +53,7 @@ export const TEAM = {
       role: "Director of Mobilization",
       bio: "Rallies members to show up, participate, and grow the community.",
       initials: "AM",
-      image: `${COMMITTEE}/annette-mukidi.jpeg`,
+      image: `${COMMITTEE}/jackie-rwanika-laroche.jpeg`,
     },
     {
       name: "Molly Nyesigomwe",

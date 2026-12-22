@@ -40,9 +40,11 @@ export function EventDetail({ event }: { event: EventItem }) {
 
         <Reveal delay={0.1}>
           <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-[0.95rem] text-ink/75">
-            <span className="inline-flex items-center gap-1.5">
-              <Clock size={15} className="text-forest" /> {event.time}
-            </span>
+            {event.time && (
+              <span className="inline-flex items-center gap-1.5">
+                <Clock size={15} className="text-forest" /> {event.time}
+              </span>
+            )}
             <span className="inline-flex items-center gap-1.5">
               <MapPin size={15} className="text-forest" /> {event.location}
             </span>

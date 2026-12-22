@@ -251,6 +251,32 @@ export const EVENTS = {
       ],
     },
     {
+      slug: "global-health-catalyst-2026",
+      title: "Global Health Catalyst",
+      // TODO: confirm the real date; photos were shared Dec 17, 2026.
+      dateISO: "2026-09-01",
+      dateLabel: "2026",
+      time: "",
+      location: "Boston, MA",
+      blurb:
+        "CoB Boston joined diaspora guests, Amb. Robie Kakonge and global health leaders at the Global Health Catalyst.",
+      tag: "Health & Tech",
+      description: [
+        "CoB Boston President Vivian Kobusingye Birchall and her diaspora guests joined Amb. Robie Kakonge at the Global Health Catalyst. They were hosted by its Founding Director, Prof. Wil Ngwa (Harvard and Johns Hopkins), and Co-Director, Prof. Stephen Avery (UPenn).",
+        "At the centre of the gathering was a piece of human-centred holographic storytelling technology, used in a session on AI-enabled education. It beams participants in live and can act as a virtual assistant that translates languages, running on cloud infrastructure.",
+        "Our members carried the Ugandan flag, set up the Community of Banyakigezi Boston banner, and closed the day together on a rooftop overlooking the Boston skyline.",
+      ],
+      gallery: [
+        { src: "/events/global-health-catalyst-2026/01.jpg", alt: "CoB Boston President Vivian Kobusingye Birchall and diaspora guests with Amb. Robie Kakonge, Prof. Wil Ngwa and Prof. Stephen Avery beside the holographic storytelling display" },
+        { src: "/events/global-health-catalyst-2026/02.jpg", alt: "CoB members holding the Ugandan flag with a summit guest" },
+        { src: "/events/global-health-catalyst-2026/03.jpg", alt: "Standing beside the Community of Banyakigezi Boston banner" },
+        { src: "/events/global-health-catalyst-2026/04.jpg", alt: "Three attendees at the Global Health Catalyst" },
+        { src: "/events/global-health-catalyst-2026/05.jpg", alt: "A member with two young attendees" },
+        { src: "/events/global-health-catalyst-2026/06.jpg", alt: "Group photo on a rooftop overlooking the Boston skyline" },
+        { src: "/events/global-health-catalyst-2026/07.jpg", alt: "Members and guests on the rooftop at dusk" },
+      ],
+    },
+    {
       slug: "end-of-year-kakungu-2026",
       title: "End of Year Kakungu",
       dateISO: "2026-12-19",
